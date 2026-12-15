@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/dulanmei/dulanmei/main/assets/falling-stars.svg" width="100%" alt="Falling Blue Stars"/>
+  <img src="./assets/falling-sword.svg" width="100%" alt="Blue Meteor Shower"/>
 </p>
 
 ---
