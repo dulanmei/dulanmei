@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="850" height="220"
+     viewBox="0 0 850 220">
+
+  <!-- Ground -->
+  <rect x="0" y="195" width="850" height="25"
+        fill="#A65F32"/>
+
+  <rect x="0" y="195" width="850" height="5"
+        fill="#65A30D"/>
+
+  <!-- Brick pattern -->
+  <path d="M0 208 H850
+           M40 200 V208 M80 208 V220
+           M120 200 V208 M160 208 V220
+           M200 200 V208 M240 208 V220
+           M280 200 V208 M320 208 V220
+           M360 200 V208 M400 208 V220
+           M440 200 V208 M480 208 V220
+           M520 200 V208 M560 208 V220
+           M600 200 V208 M640 208 V220
+           M680 200 V208 M720 208 V220
+           M760 200 V208 M800 208 V220"
+        stroke="#78350F" stroke-width="2"/>
+
+  <!-- Question block -->
+  <g transform="translate(400,65)">
+    <g>
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        values="0,0;0,0;0,-12;0,0;0,0"
+        keyTimes="0;0.39;0.43;0.48;1"
+        dur="6s"
+        repeatCount="indefinite"/>
+
+      <rect width="48" height="48" rx="3"
+            fill="#FBBF24"
+            stroke="#92400E" stroke-width="3"/>
+
+      <rect x="5" y="5" width="38" height="38"
+            fill="#FCD34D"
+            stroke="#F59E0B" stroke-width="2"/>
+
+      <text x="24" y="35"
+            text-anchor="middle"
+            font-family="monospace"
+            font-weight="bold"
+            font-size="35"
+            fill="#92400E">?</text>
+
+      <g fill="#92400E">
+        <rect x="3" y="3" width="4" height="4"/>
+        <rect x="41" y="3" width="4" height="4"/>
+        <rect x="3" y="41" width="4" height="4"/>
+        <rect x="41" y="41" width="4" height="4"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Blue reward star -->
+  <g transform="translate(424,75)">
+    <g>
+
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        values="0,0;0,0;0,-48;35,-55;80,15;100,100;100,100"
+        keyTimes="0;0.4;0.49;0.58;0.7;0.82;1"
+        dur="6s"
+        repeatCount="indefinite"/>
+
+      <animate attributeName="opacity"
+        values="0;0;1;1;1;0;0"
+        keyTimes="0;0.4;0.43;0.58;0.7;0.82;1"
+        dur="6s"
+        repeatCount="indefinite"/>
+
+      <g>
+        <animateTransform
+          attributeName="transform"
+          type="rotate"
+          from="0" to="360"
+          dur="1.5s"
+          repeatCount="indefinite"/>
+
+        <path d="M0,-18 L5,-6 L18,-6
+                 L9,3 L12,16 L0,9
+                 L-12,16 L-9,3 L-18,-6
+                 L-5,-6 Z"
+              fill="#60A5FA"
+              stroke="#2563EB"
+              stroke-width="2"/>
+
+        <rect x="-5" y="-3" width="3" height="8"
+              rx="1" fill="#172554"/>
+
+        <rect x="3" y="-3" width="3" height="8"
+              rx="1" fill="#172554"/>
+
+      </g>
+    </g>
+  </g>
+
+  <!-- Mario -->
+  <g shape-rendering="crispEdges">
+
+    <animateTransform
+      attributeName="transform"
+      type="translate"
+      values="-80,143;260,143;360,143;
+              400,113;440,143;550,143;900,143"
+      keyTimes="0;0.25;0.33;0.43;0.55;0.7;1"
+      dur="6s"
+      repeatCount="indefinite"/>
+
+    <!-- Red hat -->
+    <g fill="#DC2626">
+      <rect x="8" y="0" width="28" height="6"/>
+      <rect x="4" y="6" width="40" height="6"/>
+      <rect x="28" y="12" width="20" height="4"/>
+    </g>
+
+    <!-- Hat badge -->
+    <rect x="25" y="2" width="8" height="7"
+          fill="#FFFFFF"/>
+
+    <rect x="27" y="3" width="4" height="5"
+          fill="#DC2626"/>
+
+    <!-- Face -->
+    <g fill="#F4B183">
+      <rect x="12" y="12" width="24" height="16"/>
+      <rect x="32" y="16" width="12" height="8"/>
+      <rect x="8" y="16" width="8" height="8"/>
+    </g>
+
+    <!-- Hair and moustache -->
+    <g fill="#78350F">
+      <rect x="8" y="12" width="8" height="8"/>
+      <rect x="8" y="20" width="4" height="8"/>
+      <rect x="28" y="23" width="16" height="5"/>
+    </g>
+
+    <!-- Eye -->
+    <rect x="30" y="13" width="4" height="7"
+          fill="#111827"/>
+
+    <!-- Red shirt -->
+    <rect x="8" y="28" width="28" height="14"
+          fill="#DC2626"/>
+
+    <!-- Blue overalls -->
+    <g fill="#2563EB">
+      <rect x="14" y="28" width="6" height="12"/>
+      <rect x="28" y="28" width="6" height="12"/>
+      <rect x="14" y="36" width="20" height="10"/>
+    </g>
+
+    <!-- Buttons -->
+    <g fill="#FBBF24">
+      <rect x="16" y="36" width="4" height="4"/>
+      <rect x="28" y="36" width="4" height="4"/>
+    </g>
+
+    <!-- Arms -->
+    <rect x="2" y="30" width="8" height="10"
+          fill="#DC2626"/>
+
+    <rect x="34" y="28" width="10" height="8"
+          fill="#DC2626"/>
+
+    <!-- White gloves -->
+    <rect x="0" y="37" width="10" height="7"
+          fill="#F8FAFC"/>
+
+    <rect x="42" y="26" width="9" height="9"
+          fill="#F8FAFC"/>
+
+    <!-- Left leg -->
+    <g>
+      <animateTransform
+        attributeName="transform"
+        type="rotate"
+        values="-20 18 42;20 18 42;-20 18 42"
+        dur="0.35s"
+        repeatCount="indefinite"/>
+
+      <rect x="12" y="42" width="10" height="8"
+            fill="#2563EB"/>
+
+      <rect x="8" y="48" width="14" height="5"
+            fill="#78350F"/>
+    </g>
+
+    <!-- Right leg -->
+    <g>
+      <animateTransform
+        attributeName="transform"
+        type="rotate"
+        values="20 30 42;-20 30 42;20 30 42"
+        dur="0.35s"
+        repeatCount="indefinite"/>
+
+      <rect x="26" y="42" width="10" height="8"
+            fill="#2563EB"/>
+
+      <rect x="26" y="48" width="14" height="5"
+            fill="#78350F"/>
+    </g>
+
+  </g>
+
+  <!-- Reward text -->
+  <text x="470" y="40"
+        font-family="monospace"
+        font-weight="bold"
+        font-size="20"
+        fill="#60A5FA">
+
+    +100
+
+    <animate attributeName="opacity"
+      values="0;0;1;1;0;0"
+      keyTimes="0;0.43;0.48;0.62;0.75;1"
+      dur="6s"
+      repeatCount="indefinite"/>
+
+    <animateTransform
+      attributeName="transform"
+      type="translate"
+      from="0,10" to="0,-25"
+      dur="6s"
+      repeatCount="indefinite"/>
+
+  </text>
+
+</svg>
