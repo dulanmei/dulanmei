@@ -1,8 +1,7 @@
 ## Hi there 👋
 
 <p align="center">
-  <img src="./assets/falling-sword.svg" width="100%" alt="Falling Sword Animation"/>
+  <img src="./assets/falling-stars.svg" width="100%" alt="Falling Blue Stars Animation"/>
 </p>
 
 ---
-
