@@ -3,32 +3,19 @@
      viewBox="0 0 850 280">
 
   <defs>
-    <linearGradient id="sky" x2="0" y2="1">
+    <linearGradient id="sky"
+                    x1="0%" y1="0%"
+                    x2="0%" y2="100%">
       <stop offset="0%" stop-color="#081426"/>
       <stop offset="100%" stop-color="#294561"/>
     </linearGradient>
 
-    <linearGradient id="river" x2="0" y2="1">
+    <linearGradient id="river"
+                    x1="0%" y1="0%"
+                    x2="0%" y2="100%">
       <stop offset="0%" stop-color="#203E59"/>
       <stop offset="100%" stop-color="#091827"/>
     </linearGradient>
-
-    <radialGradient id="glow">
-      <stop offset="0%" stop-color="#FFE7A0" stop-opacity="0.8"/>
-      <stop offset="100%" stop-color="#FFD166" stop-opacity="0"/>
-    </radialGradient>
-
-    <g id="lamp">
-      <ellipse cx="0" cy="-78" rx="30" ry="30"
-               fill="url(#glow)"/>
-      <path d="M0 0 V-70 Q0 -84 12 -84"
-            fill="none" stroke="#172331"
-            stroke-width="4"/>
-      <rect x="7" y="-86" width="13" height="9"
-            rx="3" fill="#FFE7A0"/>
-      <rect x="-7" y="-3" width="14" height="4"
-            rx="2" fill="#172331"/>
-    </g>
 
     <g id="snow">
       <path d="M-5 0 H5 M-2.5 -4.3 L2.5 4.3
@@ -103,53 +90,22 @@
     <path d="M75 36 L116 61"/>
   </g>
 
-  <!-- Row of street lamps -->
-  <g transform="translate(280,178)">
-    <use href="#lamp"/>
-  </g>
+  <!-- Gentle river ripples -->
+  <g stroke="#83B4D6"
+     stroke-linecap="round"
+     opacity="0.25">
 
-  <g transform="translate(390,178)">
-    <use href="#lamp"/>
-  </g>
-
-  <g transform="translate(500,176)">
-    <use href="#lamp"/>
-  </g>
-
-  <g transform="translate(610,174)">
-    <use href="#lamp"/>
-  </g>
-
-  <g transform="translate(720,172)">
-    <use href="#lamp"/>
-  </g>
-
-  <g transform="translate(820,170)">
-    <use href="#lamp"/>
-  </g>
-
-  <!-- Golden reflections in the river -->
-  <g stroke="#FFD98A" stroke-linecap="round"
-     opacity="0.35">
-
-    <path d="M280 205 h24 M275 219 h35 M285 240 h18"/>
-    <path d="M390 205 h24 M385 222 h35 M395 245 h18"/>
-    <path d="M500 202 h24 M495 220 h35 M505 238 h18"/>
-    <path d="M610 201 h24 M605 218 h35 M615 240 h18"/>
-    <path d="M720 200 h24 M715 215 h35 M725 235 h18"/>
-    <path d="M820 200 h24 M815 215 h30"/>
+    <path d="M20 220 h90
+             M130 250 h120
+             M300 260 h100
+             M430 230 h65
+             M550 265 h100
+             M700 255 h110"/>
 
     <animate attributeName="opacity"
-             values="0.2;0.55;0.2"
-             dur="4s"
+             values="0.15;0.35;0.15"
+             dur="6s"
              repeatCount="indefinite"/>
-  </g>
-
-  <!-- Gentle river ripples -->
-  <g stroke="#83B4D6" opacity="0.25">
-    <path d="M20 220 h90 M130 250 h120
-             M300 260 h100 M430 230 h65
-             M550 265 h100 M700 255 h110"/>
   </g>
 
   <!-- Falling snow -->
@@ -159,6 +115,7 @@
       <animateTransform attributeName="transform"
         type="translate" from="0,-50" to="25,300"
         dur="8s" repeatCount="indefinite"/>
+
       <circle cx="20" cy="0" r="2"/>
       <circle cx="160" cy="35" r="1.5"/>
       <circle cx="300" cy="10" r="2"/>
@@ -173,6 +130,7 @@
         type="translate" from="0,-60" to="-30,300"
         dur="6s" begin="-3s"
         repeatCount="indefinite"/>
+
       <circle cx="60" cy="15" r="2.5"/>
       <circle cx="200" cy="40" r="2"/>
       <circle cx="340" cy="0" r="2.5"/>
@@ -186,6 +144,7 @@
         type="translate" from="0,-50" to="35,300"
         dur="10s" begin="-5s"
         repeatCount="indefinite"/>
+
       <circle cx="100" cy="10" r="1.5"/>
       <circle cx="240" cy="40" r="1"/>
       <circle cx="380" cy="20" r="1.5"/>
@@ -199,6 +158,7 @@
         type="translate" from="0,-60" to="20,300"
         dur="7s" begin="-2s"
         repeatCount="indefinite"/>
+
       <use href="#snow" x="45" y="20"/>
       <use href="#snow" x="185" y="45"/>
       <use href="#snow" x="325" y="10"/>
@@ -212,6 +172,7 @@
         type="translate" from="0,-60" to="-25,300"
         dur="9s" begin="-6s"
         repeatCount="indefinite"/>
+
       <use href="#snow" x="115" y="30"/>
       <use href="#snow" x="255" y="5"/>
       <use href="#snow" x="395" y="45"/>
@@ -225,6 +186,7 @@
         type="translate" from="0,-50" to="15,300"
         dur="5s" begin="-1s"
         repeatCount="indefinite"/>
+
       <circle cx="35" cy="10" r="1.5"/>
       <circle cx="130" cy="40" r="2"/>
       <circle cx="225" cy="15" r="1.5"/>
