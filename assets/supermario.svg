@@ -1,182 +1,87 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="850" height="240"
-     viewBox="0 0 850 240">
-
-  <!-- Sky -->
-  <rect width="850" height="240" rx="8"
-        fill="#BAE6FD"/>
-
-  <!-- Clouds -->
-  <g fill="#FFFFFF" opacity="0.9">
-    <ellipse cx="100" cy="40" rx="35" ry="12"/>
-    <ellipse cx="85" cy="30" rx="18" ry="15"/>
-    <ellipse cx="115" cy="28" rx="20" ry="17"/>
-
-    <ellipse cx="350" cy="35" rx="40" ry="12"/>
-    <ellipse cx="335" cy="25" rx="20" ry="15"/>
-    <ellipse cx="365" cy="22" rx="20" ry="18"/>
-
-    <ellipse cx="650" cy="45" rx="35" ry="12"/>
-    <ellipse cx="635" cy="35" rx="20" ry="15"/>
-    <ellipse cx="665" cy="32" rx="20" ry="18"/>
-  </g>
-
-  <!-- Background hills -->
-  <path d="M0 205 Q80 75 160 205
-           Q250 100 340 205
-           Q440 85 540 205
-           Q660 95 760 205
-           Q810 130 850 205 Z"
-        fill="#86EFAC"/>
+     width="850" height="220"
+     viewBox="0 0 850 220">
 
   <!-- Ground -->
-  <g fill="#B77945">
-    <rect x="0" y="205" width="510" height="35"/>
-    <rect x="590" y="205" width="260" height="35"/>
-  </g>
+  <rect x="0" y="195" width="850" height="25"
+        fill="#A65F32"/>
 
-  <g fill="#65A30D">
-    <rect x="0" y="205" width="510" height="6"/>
-    <rect x="590" y="205" width="260" height="6"/>
-  </g>
+  <rect x="0" y="195" width="850" height="5"
+        fill="#65A30D"/>
 
-  <!-- Ground bricks -->
-  <g stroke="#78350F" stroke-width="2">
-    <path d="M0 225 H510 M590 225 H850
-             M40 211 V225 M80 225 V240
-             M120 211 V225 M160 225 V240
-             M200 211 V225 M240 225 V240
-             M280 211 V225 M320 225 V240
-             M360 211 V225 M400 225 V240
-             M440 211 V225 M480 225 V240
-             M630 211 V225 M670 225 V240
-             M710 211 V225 M750 225 V240
-             M790 211 V225 M830 225 V240"/>
-  </g>
+  <!-- Brick pattern -->
+  <path d="M0 208 H850
+           M40 200 V208 M80 208 V220
+           M120 200 V208 M160 208 V220
+           M200 200 V208 M240 208 V220
+           M280 200 V208 M320 208 V220
+           M360 200 V208 M400 208 V220
+           M440 200 V208 M480 208 V220
+           M520 200 V208 M560 208 V220
+           M600 200 V208 M640 208 V220
+           M680 200 V208 M720 208 V220
+           M760 200 V208 M800 208 V220"
+        stroke="#78350F" stroke-width="2"/>
 
   <!-- Green pipe -->
-  <rect x="190" y="145" width="48" height="60"
-        fill="#16A34A" stroke="#166534"
-        stroke-width="3"/>
+  <g shape-rendering="crispEdges">
 
-  <rect x="182" y="135" width="64" height="18"
-        fill="#22C55E" stroke="#166534"
-        stroke-width="3"/>
+    <rect x="400" y="135"
+          width="50" height="60"
+          fill="#16A34A"
+          stroke="#166534"
+          stroke-width="3"/>
 
-  <rect x="198" y="153" width="8" height="50"
-        fill="#86EFAC"/>
+    <rect x="390" y="120"
+          width="70" height="20"
+          fill="#22C55E"
+          stroke="#166534"
+          stroke-width="3"/>
 
-  <!-- Question block -->
-  <g transform="translate(360,95)">
-    <g>
-      <animateTransform
-        attributeName="transform"
-        type="translate"
-        values="0,0;0,0;0,-10;0,0;0,0"
-        keyTimes="0;0.39;0.41;0.44;1"
-        dur="10s"
-        repeatCount="indefinite"/>
+    <rect x="400" y="124"
+          width="9" height="12"
+          fill="#86EFAC"/>
 
-      <rect width="40" height="40" rx="3"
-            fill="#FBBF24"
-            stroke="#92400E" stroke-width="3"/>
+    <rect x="407" y="140"
+          width="8" height="53"
+          fill="#4ADE80"/>
 
-      <rect x="5" y="5" width="30" height="30"
-            fill="#FCD34D"/>
+    <rect x="438" y="140"
+          width="9" height="53"
+          fill="#15803D"/>
 
-      <text x="20" y="30"
-            text-anchor="middle"
-            font-family="monospace"
-            font-size="30"
-            font-weight="bold"
-            fill="#92400E">?</text>
-    </g>
   </g>
-
-  <!-- Reward star -->
-  <g transform="translate(380,95)">
-    <g opacity="0">
-
-      <animate attributeName="opacity"
-        values="0;0;1;1;0;0"
-        keyTimes="0;0.40;0.42;0.52;0.60;1"
-        dur="10s"
-        repeatCount="indefinite"/>
-
-      <animateTransform
-        attributeName="transform"
-        type="translate"
-        values="0,0;0,0;0,-45;40,-60;80,20;80,20"
-        keyTimes="0;0.40;0.45;0.50;0.60;1"
-        dur="10s"
-        repeatCount="indefinite"/>
-
-      <path d="M0,-17 L5,-6 L17,-6
-               L9,3 L11,15 L0,9
-               L-11,15 L-9,3 L-17,-6
-               L-5,-6 Z"
-            fill="#60A5FA"
-            stroke="#2563EB"
-            stroke-width="2"/>
-
-      <rect x="-5" y="-3" width="3" height="7"
-            fill="#172554"/>
-      <rect x="3" y="-3" width="3" height="7"
-            fill="#172554"/>
-    </g>
-  </g>
-
-  <!-- Small final obstacle -->
-  <g fill="#B45309" stroke="#78350F"
-     stroke-width="2">
-    <rect x="650" y="180" width="30" height="25"/>
-    <rect x="680" y="155" width="30" height="50"/>
-  </g>
-
-  <!-- Finish flagpole -->
-  <rect x="790" y="55" width="5" height="150"
-        fill="#64748B"/>
-
-  <circle cx="792.5" cy="52" r="6"
-          fill="#FBBF24"/>
-
-  <path d="M795 60 L835 75 L795 90 Z"
-        fill="#22C55E"/>
 
   <!-- Mario -->
   <g shape-rendering="crispEdges">
 
+    <!-- Running and jumping trajectory -->
     <animateTransform
       attributeName="transform"
       type="translate"
       values="
-      -60,152;
-      110,152;
-      145,100;
-      195,65;
-      250,95;
-      265,152;
-      340,152;
-      360,95;
-      395,152;
-      460,152;
-      500,100;
-      550,65;
-      600,100;
-      610,152;
-      620,120;
-      665,85;
-      710,100;
-      725,152;
-      775,152;
-      775,152"
+        -60,142;
+        280,142;
+        315,142;
+        345,85;
+        380,48;
+        425,30;
+        470,48;
+        505,85;
+        535,142;
+        910,142"
       keyTimes="
-      0;0.12;0.16;0.20;0.24;
-      0.28;0.35;0.41;0.47;
-      0.54;0.58;0.63;0.68;
-      0.71;0.74;0.78;0.82;
-      0.85;0.92;1"
-      dur="10s"
+        0;
+        0.30;
+        0.34;
+        0.39;
+        0.44;
+        0.49;
+        0.54;
+        0.59;
+        0.64;
+        1"
+      dur="7s"
       repeatCount="indefinite"/>
 
     <!-- Red hat -->
@@ -207,6 +112,7 @@
       <rect x="28" y="23" width="16" height="5"/>
     </g>
 
+    <!-- Eye -->
     <rect x="30" y="13" width="4" height="7"
           fill="#111827"/>
 
@@ -221,32 +127,50 @@
       <rect x="14" y="36" width="20" height="10"/>
     </g>
 
-    <!-- Buttons -->
+    <!-- Golden buttons -->
     <g fill="#FBBF24">
       <rect x="16" y="36" width="4" height="4"/>
       <rect x="28" y="36" width="4" height="4"/>
     </g>
 
-    <!-- Arms -->
-    <rect x="2" y="30" width="8" height="10"
-          fill="#DC2626"/>
-
-    <rect x="34" y="28" width="10" height="8"
-          fill="#DC2626"/>
-
-    <!-- Gloves -->
-    <rect x="0" y="37" width="10" height="7"
-          fill="#FFFFFF"/>
-
-    <rect x="42" y="26" width="9" height="9"
-          fill="#FFFFFF"/>
-
-    <!-- Running left leg -->
+    <!-- Left arm -->
     <g>
       <animateTransform
         attributeName="transform"
         type="rotate"
-        values="-20 18 42;20 18 42;-20 18 42"
+        values="-20 8 30;20 8 30;-20 8 30"
+        dur="0.35s"
+        repeatCount="indefinite"/>
+
+      <rect x="2" y="30" width="8" height="10"
+            fill="#DC2626"/>
+
+      <rect x="0" y="37" width="10" height="7"
+            fill="#F8FAFC"/>
+    </g>
+
+    <!-- Right arm -->
+    <g>
+      <animateTransform
+        attributeName="transform"
+        type="rotate"
+        values="20 34 28;-20 34 28;20 34 28"
+        dur="0.35s"
+        repeatCount="indefinite"/>
+
+      <rect x="34" y="28" width="10" height="8"
+            fill="#DC2626"/>
+
+      <rect x="42" y="26" width="9" height="9"
+            fill="#F8FAFC"/>
+    </g>
+
+    <!-- Left leg -->
+    <g>
+      <animateTransform
+        attributeName="transform"
+        type="rotate"
+        values="-25 18 42;25 18 42;-25 18 42"
         dur="0.35s"
         repeatCount="indefinite"/>
 
@@ -257,12 +181,12 @@
             fill="#78350F"/>
     </g>
 
-    <!-- Running right leg -->
+    <!-- Right leg -->
     <g>
       <animateTransform
         attributeName="transform"
         type="rotate"
-        values="20 30 42;-20 30 42;20 30 42"
+        values="25 30 42;-25 30 42;25 30 42"
         dur="0.35s"
         repeatCount="indefinite"/>
 
@@ -272,23 +196,7 @@
       <rect x="26" y="48" width="14" height="5"
             fill="#78350F"/>
     </g>
+
   </g>
-
-  <!-- Victory message -->
-  <text x="720" y="35"
-        font-family="monospace"
-        font-size="20"
-        font-weight="bold"
-        fill="#166534"
-        opacity="0">
-
-    LEVEL UP!
-
-    <animate attributeName="opacity"
-      values="0;0;1;1"
-      keyTimes="0;0.91;0.94;1"
-      dur="10s"
-      repeatCount="indefinite"/>
-  </text>
 
 </svg>
