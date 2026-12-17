@@ -1,7 +1,3 @@
-## Hi there 👋
-
 <p align="center">
-  <img src="./assets/hithere.svg" width="100%" alt="Super Mario Pipe Jump Animation"/>
+  <img src="./welcome.svg" width="100%" alt="Hi there 👋"/>
 </p>
-
----
