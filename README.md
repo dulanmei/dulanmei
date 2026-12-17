@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./assets/hithere.svg" alt="Hi there 👋" width="100%">
+  <img src="./hithere.svg" width="100%" alt="Hi there 👋"/>
 </p>
