@@ -3,15 +3,9 @@
      viewBox="0 0 1000 280">
 
   <defs>
-    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#001B44"/>
-      <stop offset="50%" stop-color="#082B60"/>
-      <stop offset="100%" stop-color="#001B44"/>
-    </linearGradient>
-
     <style>
       .particle {
-        fill: white;
+        fill: #FFFFFF;
         animation: fall 8s infinite;
       }
 
@@ -91,9 +85,9 @@
     </style>
   </defs>
 
-  <!-- Deep blue background -->
+  <!-- Dark navy background -->
   <rect width="1000" height="280"
-        rx="15" fill="url(#background)"/>
+        rx="15" fill="#081426"/>
 
   <!-- Falling white particles -->
   <g>
