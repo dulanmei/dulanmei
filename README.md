@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./assets/hithere.svg" width="100%" alt="Hi there 👋"/>
+  <img src="https://raw.githubusercontent.com/dulanmei/dulanmei/main/assets/hithere.svg?v=2" width="100%" alt="Hi there 👋"/>
 </p>
