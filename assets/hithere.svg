@@ -1,79 +1,137 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="1000" height="250"
-     viewBox="0 0 1000 250">
+     width="1000" height="280"
+     viewBox="0 0 1000 280">
 
-  <rect width="1000" height="250" rx="12" fill="#081426"/>
+  <defs>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#001B44"/>
+      <stop offset="50%" stop-color="#082B60"/>
+      <stop offset="100%" stop-color="#001B44"/>
+    </linearGradient>
 
-  <!-- Falling particles -->
-  <g fill="#FFFFFF">
+    <style>
+      .particle {
+        fill: white;
+        animation: fall 8s infinite;
+      }
 
-    <circle cx="320" cy="-10" r="3">
-      <animate attributeName="cy"
-               values="-10;125;125"
-               dur="4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity"
-               values="0;1;0"
-               dur="4s" repeatCount="indefinite"/>
-    </circle>
+      @keyframes fall {
+        0% {
+          transform: translateY(-280px);
+          opacity: 0;
+        }
+        10% {
+          opacity: 1;
+        }
+        40%, 85% {
+          transform: translateY(0);
+          opacity: 1;
+        }
+        100% {
+          opacity: 0;
+        }
+      }
 
-    <circle cx="380" cy="-30" r="4">
-      <animate attributeName="cy"
-               values="-30;130;130"
-               dur="4s" begin="0.2s"
-               repeatCount="indefinite"/>
-      <animate attributeName="opacity"
-               values="0;1;0"
-               dur="4s" repeatCount="indefinite"/>
-    </circle>
+      .greeting {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 80px;
+        font-weight: 600;
+        letter-spacing: 3px;
+        fill: #FFFFFF;
+        animation: appear 8s infinite;
+      }
 
-    <circle cx="450" cy="-20" r="2">
-      <animate attributeName="cy"
-               values="-20;120;120"
-               dur="4s" begin="0.4s"
-               repeatCount="indefinite"/>
-    </circle>
+      @keyframes appear {
+        0%, 30% {
+          opacity: 0;
+        }
+        45%, 85% {
+          opacity: 1;
+        }
+        100% {
+          opacity: 0;
+        }
+      }
 
-    <circle cx="520" cy="-40" r="3">
-      <animate attributeName="cy"
-               values="-40;125;125"
-               dur="4s" begin="0.1s"
-               repeatCount="indefinite"/>
-    </circle>
+      .hand {
+        font-size: 72px;
+        transform-origin: 700px 160px;
+        animation: wave 8s infinite;
+      }
 
-    <circle cx="580" cy="-15" r="4">
-      <animate attributeName="cy"
-               values="-15;130;130"
-               dur="4s" begin="0.3s"
-               repeatCount="indefinite"/>
-    </circle>
+      @keyframes wave {
+        0%, 40% {
+          opacity: 0;
+          transform: rotate(0deg);
+        }
+        45% {
+          opacity: 1;
+          transform: rotate(0deg);
+        }
+        50% {
+          transform: rotate(20deg);
+        }
+        55% {
+          transform: rotate(-15deg);
+        }
+        60% {
+          transform: rotate(20deg);
+        }
+        65% {
+          transform: rotate(-10deg);
+        }
+        70%, 85% {
+          opacity: 1;
+          transform: rotate(0deg);
+        }
+        100% {
+          opacity: 0;
+        }
+      }
+    </style>
+  </defs>
 
-    <circle cx="650" cy="-25" r="2">
-      <animate attributeName="cy"
-               values="-25;125;125"
-               dur="4s" begin="0.5s"
-               repeatCount="indefinite"/>
-    </circle>
+  <!-- Deep blue background -->
+  <rect width="1000" height="280"
+        rx="15" fill="url(#background)"/>
 
+  <!-- Falling white particles -->
+  <g>
+    <circle class="particle" cx="230" cy="105" r="3" style="animation-delay:0.1s"/>
+    <circle class="particle" cx="245" cy="130" r="2" style="animation-delay:0.3s"/>
+    <circle class="particle" cx="260" cy="150" r="3" style="animation-delay:0.5s"/>
+    <circle class="particle" cx="280" cy="110" r="2" style="animation-delay:0.2s"/>
+    <circle class="particle" cx="300" cy="140" r="3" style="animation-delay:0.4s"/>
+    <circle class="particle" cx="320" cy="160" r="2" style="animation-delay:0.6s"/>
+    <circle class="particle" cx="340" cy="115" r="3" style="animation-delay:0.1s"/>
+    <circle class="particle" cx="360" cy="145" r="2" style="animation-delay:0.7s"/>
+    <circle class="particle" cx="380" cy="125" r="3" style="animation-delay:0.3s"/>
+    <circle class="particle" cx="400" cy="155" r="2" style="animation-delay:0.5s"/>
+    <circle class="particle" cx="420" cy="110" r="3" style="animation-delay:0.2s"/>
+    <circle class="particle" cx="440" cy="135" r="2" style="animation-delay:0.4s"/>
+    <circle class="particle" cx="460" cy="150" r="3" style="animation-delay:0.6s"/>
+    <circle class="particle" cx="480" cy="120" r="2" style="animation-delay:0.1s"/>
+    <circle class="particle" cx="500" cy="140" r="3" style="animation-delay:0.8s"/>
+    <circle class="particle" cx="520" cy="160" r="2" style="animation-delay:0.3s"/>
+    <circle class="particle" cx="540" cy="115" r="3" style="animation-delay:0.5s"/>
+    <circle class="particle" cx="560" cy="145" r="2" style="animation-delay:0.2s"/>
+    <circle class="particle" cx="580" cy="125" r="3" style="animation-delay:0.7s"/>
+    <circle class="particle" cx="600" cy="150" r="2" style="animation-delay:0.4s"/>
+    <circle class="particle" cx="620" cy="110" r="3" style="animation-delay:0.6s"/>
+    <circle class="particle" cx="640" cy="140" r="2" style="animation-delay:0.1s"/>
   </g>
 
-  <!-- Welcome text -->
-  <text x="500" y="145"
-        text-anchor="middle"
-        font-family="Arial, Helvetica, sans-serif"
-        font-size="76"
-        font-weight="300"
-        letter-spacing="8"
-        fill="#FFFFFF"
-        opacity="0">
-
+  <!-- Greeting -->
+  <text class="greeting"
+        x="455" y="165"
+        text-anchor="middle">
     Hi there
+  </text>
 
-    <animate attributeName="opacity"
-             values="0;0;1;1;0"
-             keyTimes="0;0.3;0.5;0.9;1"
-             dur="4s"
-             repeatCount="indefinite"/>
-
+  <!-- Waving hand -->
+  <text class="hand"
+        x="660" y="165">
+    👋
   </text>
 
 </svg>
