@@ -6,6 +6,8 @@
     <style>
       .particle {
         fill: #FFFFFF;
+        font-family: Arial, Helvetica, sans-serif;
+        text-anchor: middle;
         animation: fall 8s infinite;
       }
 
@@ -89,30 +91,73 @@
   <rect width="1000" height="280"
         rx="15" fill="#081426"/>
 
-  <!-- Falling white particles -->
+  <!-- Falling snowflakes -->
   <g>
-    <circle class="particle" cx="230" cy="105" r="3" style="animation-delay:0.1s"/>
-    <circle class="particle" cx="245" cy="130" r="2" style="animation-delay:0.3s"/>
-    <circle class="particle" cx="260" cy="150" r="3" style="animation-delay:0.5s"/>
-    <circle class="particle" cx="280" cy="110" r="2" style="animation-delay:0.2s"/>
-    <circle class="particle" cx="300" cy="140" r="3" style="animation-delay:0.4s"/>
-    <circle class="particle" cx="320" cy="160" r="2" style="animation-delay:0.6s"/>
-    <circle class="particle" cx="340" cy="115" r="3" style="animation-delay:0.1s"/>
-    <circle class="particle" cx="360" cy="145" r="2" style="animation-delay:0.7s"/>
-    <circle class="particle" cx="380" cy="125" r="3" style="animation-delay:0.3s"/>
-    <circle class="particle" cx="400" cy="155" r="2" style="animation-delay:0.5s"/>
-    <circle class="particle" cx="420" cy="110" r="3" style="animation-delay:0.2s"/>
-    <circle class="particle" cx="440" cy="135" r="2" style="animation-delay:0.4s"/>
-    <circle class="particle" cx="460" cy="150" r="3" style="animation-delay:0.6s"/>
-    <circle class="particle" cx="480" cy="120" r="2" style="animation-delay:0.1s"/>
-    <circle class="particle" cx="500" cy="140" r="3" style="animation-delay:0.8s"/>
-    <circle class="particle" cx="520" cy="160" r="2" style="animation-delay:0.3s"/>
-    <circle class="particle" cx="540" cy="115" r="3" style="animation-delay:0.5s"/>
-    <circle class="particle" cx="560" cy="145" r="2" style="animation-delay:0.2s"/>
-    <circle class="particle" cx="580" cy="125" r="3" style="animation-delay:0.7s"/>
-    <circle class="particle" cx="600" cy="150" r="2" style="animation-delay:0.4s"/>
-    <circle class="particle" cx="620" cy="110" r="3" style="animation-delay:0.6s"/>
-    <circle class="particle" cx="640" cy="140" r="2" style="animation-delay:0.1s"/>
+    <text class="particle" x="230" y="105"
+          font-size="15" style="animation-delay:0.1s">❄</text>
+
+    <text class="particle" x="245" y="130"
+          font-size="10" style="animation-delay:0.3s">❄</text>
+
+    <text class="particle" x="260" y="150"
+          font-size="15" style="animation-delay:0.5s">❄</text>
+
+    <text class="particle" x="280" y="110"
+          font-size="10" style="animation-delay:0.2s">❄</text>
+
+    <text class="particle" x="300" y="140"
+          font-size="15" style="animation-delay:0.4s">❄</text>
+
+    <text class="particle" x="320" y="160"
+          font-size="10" style="animation-delay:0.6s">❄</text>
+
+    <text class="particle" x="340" y="115"
+          font-size="15" style="animation-delay:0.1s">❄</text>
+
+    <text class="particle" x="360" y="145"
+          font-size="10" style="animation-delay:0.7s">❄</text>
+
+    <text class="particle" x="380" y="125"
+          font-size="15" style="animation-delay:0.3s">❄</text>
+
+    <text class="particle" x="400" y="155"
+          font-size="10" style="animation-delay:0.5s">❄</text>
+
+    <text class="particle" x="420" y="110"
+          font-size="15" style="animation-delay:0.2s">❄</text>
+
+    <text class="particle" x="440" y="135"
+          font-size="10" style="animation-delay:0.4s">❄</text>
+
+    <text class="particle" x="460" y="150"
+          font-size="15" style="animation-delay:0.6s">❄</text>
+
+    <text class="particle" x="480" y="120"
+          font-size="10" style="animation-delay:0.1s">❄</text>
+
+    <text class="particle" x="500" y="140"
+          font-size="15" style="animation-delay:0.8s">❄</text>
+
+    <text class="particle" x="520" y="160"
+          font-size="10" style="animation-delay:0.3s">❄</text>
+
+    <text class="particle" x="540" y="115"
+          font-size="15" style="animation-delay:0.5s">❄</text>
+
+    <text class="particle" x="560" y="145"
+          font-size="10" style="animation-delay:0.2s">❄</text>
+
+    <text class="particle" x="580" y="125"
+          font-size="15" style="animation-delay:0.7s">❄</text>
+
+    <text class="particle" x="600" y="150"
+          font-size="10" style="animation-delay:0.4s">❄</text>
+
+    <text class="particle" x="620" y="110"
+          font-size="15" style="animation-delay:0.6s">❄</text>
+
+    <text class="particle" x="640" y="140"
+          font-size="10" style="animation-delay:0.1s">❄</text>
   </g>
 
   <!-- Greeting -->
