@@ -1,3 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/dulanmei/dulanmei/main/assets/supermario.svg?v=2" width="100%" alt="tree"/>
+  <img src="./assets/supermario.svg"
+       width="850"
+       alt="Winter Night">
 </p>
