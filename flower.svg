@@ -1,332 +1,400 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-     xmlns:xlink="http://www.w3.org/1999/xlink"
      width="850" height="280"
      viewBox="0 0 850 280">
 
   <defs>
-
-    <!-- Sky -->
-    <linearGradient id="sky" x1="0%" y1="0%"
-                    x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#75BFFF"/>
-      <stop offset="100%" stop-color="#E8F7FF"/>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#83C5F5"/>
+      <stop offset="100%" stop-color="#E8F5FF"/>
     </linearGradient>
 
-    <!-- Green field -->
-    <linearGradient id="field" x1="0%" y1="0%"
-                    x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#A3D977"/>
-      <stop offset="100%" stop-color="#438B39"/>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#91C96B"/>
+      <stop offset="100%" stop-color="#397D36"/>
     </linearGradient>
 
-    <!-- Country path -->
-    <linearGradient id="road" x1="0%" y1="0%"
-                    x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#F0E3BD"/>
-      <stop offset="100%" stop-color="#C9A477"/>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8DAB4"/>
+      <stop offset="100%" stop-color="#C8A478"/>
     </linearGradient>
-
-    <!-- Sunflower petals -->
-    <g id="flowerHead" fill="#FFD633">
-
-      <ellipse cx="0" cy="-7" rx="2.5" ry="5"/>
-      <ellipse cx="0" cy="-7" rx="2.5" ry="5"
-               transform="rotate(30)"/>
-      <ellipse cx="0" cy="-7" rx="2.5" ry="5"
-               transform="rotate(60)"/>
-      <ellipse cx="0" cy="-7" rx="2.5" ry="5"
-               transform="rotate(90)"/>
-      <ellipse cx="0" cy="-7" rx="2.5" ry="5"
-               transform="rotate(120)"/>
-      <ellipse cx="0" cy="-7" rx="2.5" ry="5"
-               transform="rotate(150)"/>
-      <ellipse cx="0" cy="-7" rx="2.5" ry="5"
-               transform="rotate(180)"/>
-      <ellipse cx="0" cy="-7" rx="2.5" ry="5"
-               transform="rotate(210)"/>
-      <ellipse cx="0" cy="-7" rx="2.5" ry="5"
-               transform="rotate(240)"/>
-      <ellipse cx="0" cy="-7" rx="2.5" ry="5"
-               transform="rotate(270)"/>
-      <ellipse cx="0" cy="-7" rx="2.5" ry="5"
-               transform="rotate(300)"/>
-      <ellipse cx="0" cy="-7" rx="2.5" ry="5"
-               transform="rotate(330)"/>
-
-      <!-- Flower center -->
-      <circle r="6" fill="#75451D"/>
-      <circle r="4.5" fill="#93602C"/>
-
-      <g fill="#543719" opacity="0.8">
-        <circle cx="-2" cy="-2" r="0.8"/>
-        <circle cx="2" cy="-2" r="0.8"/>
-        <circle cx="0" cy="0" r="0.8"/>
-        <circle cx="-2" cy="2" r="0.8"/>
-        <circle cx="2" cy="2" r="0.8"/>
-      </g>
-
-    </g>
-
-    <!-- Complete sunflower -->
-    <g id="sunflower">
-
-      <path d="M0 0 Q-2 -12 0 -26"
-            stroke="#347C35"
-            stroke-width="2"
-            fill="none"/>
-
-      <!-- Leaves -->
-      <path d="M0 -8 Q-12 -20 -13 -10
-               Q-9 -4 0 -8 Z"
-            fill="#479E3F"/>
-
-      <path d="M0 -15 Q12 -27 13 -17
-               Q9 -10 0 -15 Z"
-            fill="#65B94B"/>
-
-      <!-- Flower head -->
-      <use xlink:href="#flowerHead"
-           transform="translate(0 -29)"/>
-
-      <!-- Gentle wind -->
-      <animateTransform
-        attributeName="transform"
-        type="rotate"
-        values="-4 0 0;4 0 0;-4 0 0"
-        dur="3.8s"
-        repeatCount="indefinite"/>
-
-    </g>
-
-    <!-- Dense sunflower pattern -->
-    <pattern id="flowersSmall"
-             width="19" height="17"
-             patternUnits="userSpaceOnUse">
-
-      <use xlink:href="#sunflower"
-           transform="translate(5 17) scale(0.35)"/>
-
-      <use xlink:href="#sunflower"
-           transform="translate(15 10) scale(0.30)"/>
-
-    </pattern>
-
-    <pattern id="flowersMedium"
-             width="28" height="23"
-             patternUnits="userSpaceOnUse">
-
-      <use xlink:href="#sunflower"
-           transform="translate(7 23) scale(0.55)"/>
-
-      <use xlink:href="#sunflower"
-           transform="translate(21 15) scale(0.48)"/>
-
-    </pattern>
-
-    <pattern id="flowersLarge"
-             width="38" height="30"
-             patternUnits="userSpaceOnUse">
-
-      <use xlink:href="#sunflower"
-           transform="translate(9 30) scale(0.8)"/>
-
-      <use xlink:href="#sunflower"
-           transform="translate(28 19) scale(0.7)"/>
-
-    </pattern>
-
-    <!-- Grass texture -->
-    <pattern id="grassTexture"
-             width="24" height="18"
-             patternUnits="userSpaceOnUse">
-
-      <path d="M5 18 Q2 12 0 10
-               M5 18 Q7 9 10 7
-               M17 18 Q14 11 12 9
-               M17 18 Q19 10 23 8"
-            stroke="#347A35"
-            stroke-width="1"
-            opacity="0.35"
-            fill="none"/>
-
-    </pattern>
-
   </defs>
 
-  <!-- Blue sky -->
-  <rect width="850" height="280"
-        fill="url(#sky)"/>
+  <!-- Sky -->
+  <rect width="850" height="280" fill="url(#sky)"/>
 
-  <!-- Warm sunlight -->
-  <circle cx="710" cy="43" r="34"
-          fill="#FFF2A5"
-          opacity="0.25"/>
-
-  <circle cx="710" cy="43" r="24"
-          fill="#FFE68A"/>
+  <!-- Sun -->
+  <circle cx="710" cy="45" r="32"
+          fill="#FFF2AE" opacity="0.35"/>
+  <circle cx="710" cy="45" r="23"
+          fill="#FFE48A"/>
 
   <!-- Moving clouds -->
   <g fill="#FFFFFF" opacity="0.9">
+    <ellipse cx="110" cy="45" rx="50" ry="15"/>
+    <ellipse cx="90" cy="35" rx="25" ry="20"/>
+    <ellipse cx="130" cy="30" rx="28" ry="23"/>
 
-    <ellipse cx="110" cy="45" rx="49" ry="15"/>
-    <ellipse cx="88" cy="36" rx="25" ry="19"/>
-    <ellipse cx="130" cy="31" rx="28" ry="23"/>
+    <ellipse cx="370" cy="60" rx="55" ry="15"/>
+    <ellipse cx="345" cy="48" rx="26" ry="20"/>
+    <ellipse cx="390" cy="43" rx="28" ry="22"/>
 
-    <ellipse cx="365" cy="55" rx="55" ry="14"/>
-    <ellipse cx="340" cy="45" rx="25" ry="19"/>
-    <ellipse cx="382" cy="40" rx="28" ry="22"/>
-
-    <ellipse cx="590" cy="85" rx="37" ry="10"/>
-    <ellipse cx="580" cy="77" rx="20" ry="14"/>
+    <ellipse cx="600" cy="85" rx="40" ry="12"/>
+    <ellipse cx="585" cy="75" rx="22" ry="17"/>
 
     <animateTransform
       attributeName="transform"
       type="translate"
-      values="-15 0;25 0;-15 0"
-      dur="35s"
+      values="0 0;25 0;0 0"
+      dur="30s"
       repeatCount="indefinite"/>
-
   </g>
 
   <!-- Distant hills -->
-  <path d="M0 140
-           Q90 65 190 135
-           Q290 80 410 140
-           Q530 65 650 135
-           Q750 75 850 130
+  <path d="M0 140 Q100 65 210 135
+           Q310 80 425 140
+           Q550 70 650 135
+           Q750 80 850 140
            V280 H0 Z"
         fill="#A2C987"/>
 
-  <path d="M0 145
-           Q120 100 240 145
+  <path d="M0 145 Q120 100 240 145
            Q340 105 450 145
            Q620 100 850 140
            V280 H0 Z"
         fill="#79B65F"/>
 
-  <!-- Main green field -->
+  <!-- Green field -->
   <rect x="0" y="130"
         width="850" height="150"
         fill="url(#field)"/>
 
-  <!-- Right field grass -->
-  <path d="M440 130 H850 V280 H580
-           Q480 190 440 130 Z"
-        fill="url(#grassTexture)"/>
-
-  <!-- Distant sunflower field -->
-  <path d="M0 130 H410
-           L380 165 H0 Z"
-        fill="url(#flowersSmall)"/>
-
-  <!-- Middle sunflower field -->
-  <path d="M0 160 H385
-           L330 220 H0 Z"
-        fill="url(#flowersMedium)"/>
-
-  <!-- Foreground sunflower field -->
-  <path d="M0 210 H340
-           L270 280 H0 Z"
-        fill="url(#flowersLarge)"/>
-
-  <!-- Central countryside path -->
-  <path d="M410 130
-           L440 130
+  <!-- Central path -->
+  <path d="M410 130 L440 130
            Q475 190 580 280
            H270
            Q375 190 410 130 Z"
         fill="url(#road)"/>
 
-  <!-- Natural path edges -->
+  <!-- Path edges -->
   <path d="M410 130 Q375 190 270 280
            M440 130 Q475 190 580 280"
-        stroke="#8C8D46"
+        stroke="#708A43"
         stroke-width="2"
-        opacity="0.6"
         fill="none"/>
 
-  <!-- Subtle path texture -->
-  <g fill="#A78B65" opacity="0.35">
+  <!-- Distant sunflower stems -->
+  <path d="M10 150 v-8 M25 150 v-8
+           M40 150 v-8 M55 150 v-8
+           M70 150 v-8 M85 150 v-8
+           M100 150 v-8 M115 150 v-8
+           M130 150 v-8 M145 150 v-8
+           M160 150 v-8 M175 150 v-8
+           M190 150 v-8 M205 150 v-8
+           M220 150 v-8 M235 150 v-8
+           M250 150 v-8 M265 150 v-8
+           M280 150 v-8 M295 150 v-8
+           M310 150 v-8 M325 150 v-8
+           M340 150 v-8 M355 150 v-8
+           M370 150 v-8 M385 150 v-8"
+        stroke="#397C32"
+        stroke-width="1.5"/>
 
-    <ellipse cx="424" cy="145" rx="3" ry="0.8"/>
-    <ellipse cx="435" cy="160" rx="4" ry="1"/>
-    <ellipse cx="402" cy="180" rx="5" ry="1.2"/>
-    <ellipse cx="450" cy="190" rx="6" ry="1.5"/>
-    <ellipse cx="385" cy="220" rx="7" ry="2"/>
-    <ellipse cx="470" cy="235" rx="8" ry="2"/>
-    <ellipse cx="330" cy="265" rx="10" ry="2"/>
-    <ellipse cx="520" cy="270" rx="9" ry="2"/>
+  <!-- Distant yellow flowers -->
+  <path d="M10 142 h0 M25 142 h0
+           M40 142 h0 M55 142 h0
+           M70 142 h0 M85 142 h0
+           M100 142 h0 M115 142 h0
+           M130 142 h0 M145 142 h0
+           M160 142 h0 M175 142 h0
+           M190 142 h0 M205 142 h0
+           M220 142 h0 M235 142 h0
+           M250 142 h0 M265 142 h0
+           M280 142 h0 M295 142 h0
+           M310 142 h0 M325 142 h0
+           M340 142 h0 M355 142 h0
+           M370 142 h0 M385 142 h0"
+        stroke="#FFD536"
+        stroke-width="7"
+        stroke-linecap="round"/>
+
+  <path d="M10 142 h0 M25 142 h0
+           M40 142 h0 M55 142 h0
+           M70 142 h0 M85 142 h0
+           M100 142 h0 M115 142 h0
+           M130 142 h0 M145 142 h0
+           M160 142 h0 M175 142 h0
+           M190 142 h0 M205 142 h0
+           M220 142 h0 M235 142 h0
+           M250 142 h0 M265 142 h0
+           M280 142 h0 M295 142 h0
+           M310 142 h0 M325 142 h0
+           M340 142 h0 M355 142 h0
+           M370 142 h0 M385 142 h0"
+        stroke="#825020"
+        stroke-width="3"
+        stroke-linecap="round"/>
+
+  <!-- Dense middle-distance flowers -->
+  <g stroke-linecap="round">
+
+    <path d="M8 163 h0 M23 169 h0
+             M38 160 h0 M53 170 h0
+             M68 162 h0 M83 168 h0
+             M98 160 h0 M113 170 h0
+             M128 162 h0 M143 168 h0
+             M158 160 h0 M173 170 h0
+             M188 162 h0 M203 168 h0
+             M218 160 h0 M233 170 h0
+             M248 162 h0 M263 168 h0
+             M278 160 h0 M293 170 h0
+             M308 162 h0 M323 168 h0
+             M338 160 h0 M353 170 h0
+             M368 162 h0"
+          stroke="#FFCE27"
+          stroke-width="10"/>
+
+    <path d="M8 163 h0 M23 169 h0
+             M38 160 h0 M53 170 h0
+             M68 162 h0 M83 168 h0
+             M98 160 h0 M113 170 h0
+             M128 162 h0 M143 168 h0
+             M158 160 h0 M173 170 h0
+             M188 162 h0 M203 168 h0
+             M218 160 h0 M233 170 h0
+             M248 162 h0 M263 168 h0
+             M278 160 h0 M293 170 h0
+             M308 162 h0 M323 168 h0
+             M338 160 h0 M353 170 h0
+             M368 162 h0"
+          stroke="#795020"
+          stroke-width="4"/>
+
+    <animateTransform
+      attributeName="transform"
+      type="translate"
+      values="-1 0;1 0;-1 0"
+      dur="3s"
+      repeatCount="indefinite"/>
 
   </g>
 
-  <!-- Additional sunflowers near the path -->
+  <!-- Middle field stems -->
+  <path d="M12 208 v-22 M35 208 v-22
+           M58 208 v-22 M81 208 v-22
+           M104 208 v-22 M127 208 v-22
+           M150 208 v-22 M173 208 v-22
+           M196 208 v-22 M219 208 v-22
+           M242 208 v-22 M265 208 v-22
+           M288 208 v-22 M311 208 v-22
+           M334 208 v-22"
+        stroke="#276C2C"
+        stroke-width="2"/>
+
+  <!-- Middle field leaves -->
+  <path d="M12 201 l-7 -5 M12 196 l7 -5
+           M35 201 l-7 -5 M35 196 l7 -5
+           M58 201 l-7 -5 M58 196 l7 -5
+           M81 201 l-7 -5 M81 196 l7 -5
+           M104 201 l-7 -5 M104 196 l7 -5
+           M127 201 l-7 -5 M127 196 l7 -5
+           M150 201 l-7 -5 M150 196 l7 -5
+           M173 201 l-7 -5 M173 196 l7 -5
+           M196 201 l-7 -5 M196 196 l7 -5
+           M219 201 l-7 -5 M219 196 l7 -5
+           M242 201 l-7 -5 M242 196 l7 -5
+           M265 201 l-7 -5 M265 196 l7 -5
+           M288 201 l-7 -5 M288 196 l7 -5
+           M311 201 l-7 -5 M311 196 l7 -5
+           M334 201 l-7 -5 M334 196 l7 -5"
+        stroke="#65B94B"
+        stroke-width="4"
+        stroke-linecap="round"/>
+
+  <!-- Middle field flower heads -->
+  <g stroke-linecap="round">
+
+    <path d="M12 186 h0 M35 186 h0
+             M58 186 h0 M81 186 h0
+             M104 186 h0 M127 186 h0
+             M150 186 h0 M173 186 h0
+             M196 186 h0 M219 186 h0
+             M242 186 h0 M265 186 h0
+             M288 186 h0 M311 186 h0
+             M334 186 h0"
+          stroke="#FFDA32"
+          stroke-width="15"/>
+
+    <path d="M12 186 h0 M35 186 h0
+             M58 186 h0 M81 186 h0
+             M104 186 h0 M127 186 h0
+             M150 186 h0 M173 186 h0
+             M196 186 h0 M219 186 h0
+             M242 186 h0 M265 186 h0
+             M288 186 h0 M311 186 h0
+             M334 186 h0"
+          stroke="#805022"
+          stroke-width="7"/>
+
+    <animateTransform
+      attributeName="transform"
+      type="translate"
+      values="-1 0;2 0;-1 0"
+      dur="4s"
+      repeatCount="indefinite"/>
+
+  </g>
+
+  <!-- Additional dense flower rows -->
+  <g stroke-linecap="round">
+
+    <path d="M5 210 h0 M24 216 h0
+             M43 209 h0 M62 216 h0
+             M81 210 h0 M100 216 h0
+             M119 209 h0 M138 216 h0
+             M157 210 h0 M176 216 h0
+             M195 209 h0 M214 216 h0
+             M233 210 h0 M252 216 h0
+             M271 209 h0 M290 216 h0
+             M309 210 h0"
+          stroke="#FFC928"
+          stroke-width="13"/>
+
+    <path d="M5 210 h0 M24 216 h0
+             M43 209 h0 M62 216 h0
+             M81 210 h0 M100 216 h0
+             M119 209 h0 M138 216 h0
+             M157 210 h0 M176 216 h0
+             M195 209 h0 M214 216 h0
+             M233 210 h0 M252 216 h0
+             M271 209 h0 M290 216 h0
+             M309 210 h0"
+          stroke="#795020"
+          stroke-width="6"/>
+
+  </g>
+
+  <!-- Foreground sunflower stems -->
+  <path d="M15 280 Q12 260 15 240
+           M45 280 Q42 260 45 235
+           M75 280 Q72 260 75 242
+           M105 280 Q102 260 105 235
+           M135 280 Q132 260 135 240
+           M165 280 Q162 260 165 235
+           M195 280 Q192 260 195 242
+           M225 280 Q222 260 225 235
+           M255 280 Q252 260 255 240"
+        stroke="#216B30"
+        stroke-width="3"
+        fill="none"/>
+
+  <!-- Foreground leaves -->
+  <path d="M15 268 l-10 -8 M15 258 l10 -8
+           M45 268 l-10 -8 M45 258 l10 -8
+           M75 268 l-10 -8 M75 258 l10 -8
+           M105 268 l-10 -8 M105 258 l10 -8
+           M135 268 l-10 -8 M135 258 l10 -8
+           M165 268 l-10 -8 M165 258 l10 -8
+           M195 268 l-10 -8 M195 258 l10 -8
+           M225 268 l-10 -8 M225 258 l10 -8
+           M255 268 l-10 -8 M255 258 l10 -8"
+        stroke="#65B94B"
+        stroke-width="6"
+        stroke-linecap="round"/>
+
+  <!-- Foreground sunflower heads -->
   <g>
 
-    <use xlink:href="#sunflower"
-         transform="translate(395 153) scale(0.32)"/>
+    <g fill="#FFD52E">
+      <circle cx="15" cy="240" r="12"/>
+      <circle cx="45" cy="235" r="12"/>
+      <circle cx="75" cy="242" r="12"/>
+      <circle cx="105" cy="235" r="12"/>
+      <circle cx="135" cy="240" r="12"/>
+      <circle cx="165" cy="235" r="12"/>
+      <circle cx="195" cy="242" r="12"/>
+      <circle cx="225" cy="235" r="12"/>
+      <circle cx="255" cy="240" r="12"/>
+    </g>
 
-    <use xlink:href="#sunflower"
-         transform="translate(380 174) scale(0.42)"/>
+    <g fill="#F4B921">
+      <circle cx="15" cy="240" r="9"/>
+      <circle cx="45" cy="235" r="9"/>
+      <circle cx="75" cy="242" r="9"/>
+      <circle cx="105" cy="235" r="9"/>
+      <circle cx="135" cy="240" r="9"/>
+      <circle cx="165" cy="235" r="9"/>
+      <circle cx="195" cy="242" r="9"/>
+      <circle cx="225" cy="235" r="9"/>
+      <circle cx="255" cy="240" r="9"/>
+    </g>
 
-    <use xlink:href="#sunflower"
-         transform="translate(365 191) scale(0.5)"/>
+    <g fill="#75451D">
+      <circle cx="15" cy="240" r="6"/>
+      <circle cx="45" cy="235" r="6"/>
+      <circle cx="75" cy="242" r="6"/>
+      <circle cx="105" cy="235" r="6"/>
+      <circle cx="135" cy="240" r="6"/>
+      <circle cx="165" cy="235" r="6"/>
+      <circle cx="195" cy="242" r="6"/>
+      <circle cx="225" cy="235" r="6"/>
+      <circle cx="255" cy="240" r="6"/>
+    </g>
 
-    <use xlink:href="#sunflower"
-         transform="translate(345 211) scale(0.65)"/>
-
-    <use xlink:href="#sunflower"
-         transform="translate(320 235) scale(0.8)"/>
-
-    <use xlink:href="#sunflower"
-         transform="translate(285 267) scale(0.9)"/>
-
-    <use xlink:href="#sunflower"
-         transform="translate(250 280) scale(1)"/>
-
-  </g>
-
-  <!-- Foreground sunflowers -->
-  <g>
-
-    <use xlink:href="#sunflower"
-         transform="translate(12 278) scale(1.05)"/>
-
-    <use xlink:href="#sunflower"
-         transform="translate(45 270) scale(0.9)"/>
-
-    <use xlink:href="#sunflower"
-         transform="translate(75 280) scale(1.1)"/>
-
-    <use xlink:href="#sunflower"
-         transform="translate(110 275) scale(0.95)"/>
-
-    <use xlink:href="#sunflower"
-         transform="translate(145 280) scale(1.05)"/>
-
-    <use xlink:href="#sunflower"
-         transform="translate(180 270) scale(0.9)"/>
-
-    <use xlink:href="#sunflower"
-         transform="translate(215 280) scale(1.1)"/>
+    <animateTransform
+      attributeName="transform"
+      type="translate"
+      values="-2 0;2 0;-2 0"
+      dur="3.5s"
+      repeatCount="indefinite"/>
 
   </g>
 
-  <!-- Grass beside the path -->
-  <g stroke="#367D36"
-     stroke-width="1.5"
+  <!-- Green meadow texture -->
+  <g stroke="#347C35"
+     stroke-width="2"
      stroke-linecap="round"
-     fill="none">
+     fill="none"
+     opacity="0.7">
 
-    <path d="M590 280 l-6 -15
-             M590 280 l5 -20
-             M620 280 l-4 -12
-             M650 280 l8 -18
-             M680 280 l-7 -16
-             M710 280 l6 -20
-             M750 280 l-5 -15
-             M790 280 l8 -17
-             M830 280 l-6 -19"/>
+    <path d="M480 150 l-3 -5
+             M520 155 l4 -6
+             M570 160 l-3 -7
+             M620 145 l4 -6
+             M680 165 l-4 -7
+             M740 150 l4 -6
+             M810 165 l-3 -7
 
+             M530 185 l-5 -9
+             M580 195 l5 -10
+             M630 180 l-4 -8
+             M690 200 l5 -10
+             M750 185 l-5 -9
+             M820 200 l4 -10
+
+             M580 230 l-6 -12
+             M630 245 l6 -13
+             M690 225 l-5 -11
+             M750 250 l6 -13
+             M810 235 l-6 -12
+
+             M600 280 l-7 -18
+             M650 275 l8 -16
+             M700 280 l-7 -20
+             M750 275 l8 -18
+             M800 280 l-6 -20
+             M840 275 l7 -17"/>
+
+  </g>
+
+  <!-- Small stones on the path -->
+  <g fill="#A78B65" opacity="0.4">
+    <ellipse cx="424" cy="150" rx="3" ry="1"/>
+    <ellipse cx="435" cy="170" rx="4" ry="1"/>
+    <ellipse cx="402" cy="190" rx="5" ry="1.5"/>
+    <ellipse cx="450" cy="215" rx="6" ry="2"/>
+    <ellipse cx="380" cy="240" rx="7" ry="2"/>
+    <ellipse cx="510" cy="265" rx="9" ry="2"/>
+    <ellipse cx="330" cy="270" rx="8" ry="2"/>
   </g>
 
 </svg>
