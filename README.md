@@ -1,3 +1,4 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/dulanmei/dulanmei/main/assets/flower.svg" width="850" alt="Sunflower Field">
+  <img src="./assets/hithere.svg" width="850" alt="Test 1">
+  <img src="./assets/flower.svg" width="850" alt="Test 2">
 </p>
